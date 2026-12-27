@@ -67,8 +67,17 @@ com.example.spendwise
 
 ## Screenshots
 
-Screenshots of the application will be added here.
+### Home Screen
+![SpendWise Home Screen](screenshots/home.png)
 
+### Transactions
+![SpendWise Transactions](screenshots/transactions.png)
+
+### Budget Management
+![SpendWise Budget](screenshots/budget.png)
+
+### Analytics
+![SpendWise Analytics](screenshots/analytics.png)
 ## Getting Started
 
 1. Clone the repository:
