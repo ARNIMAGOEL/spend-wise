@@ -75,7 +75,7 @@ com.example.spendwise
 
 ![SpendWise Analytics](screenshots/analytics.jpeg)
 
-![SpendWise Home](screenshots/home.jpeg)
+![SpendWise Login](screenshots/login.jpeg)
 
 1. Clone the repository:
 
