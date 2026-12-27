@@ -67,18 +67,15 @@ com.example.spendwise
 
 ## Screenshots
 
-### Home Screen
-![SpendWise Home Screen](screenshots/home.png)
+![SpendWise Home Screen](screenshots/home.jpeg)
 
-### Transactions
-![SpendWise Transactions](screenshots/transactions.png)
+![SpendWise Transactions](screenshots/transactions.jpeg)
 
-### Budget Management
-![SpendWise Budget](screenshots/budget.png)
+![SpendWise Budget](screenshots/budget.jpeg)
 
-### Analytics
-![SpendWise Analytics](screenshots/analytics.png)
-## Getting Started
+![SpendWise Analytics](screenshots/analytics.jpeg)
+
+![SpendWise Home](screenshots/home.jpeg)
 
 1. Clone the repository:
 
