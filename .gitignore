@@ -1,0 +1,50 @@
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+# Signing keys
+*.jks
+*.keystore
+
+# Private credentials
+*.pem
+*.p12
+service-account*.json
+
+# Build outputs
+/app/release/
+/app/build/
+
+# IDE and OS files
+.idea/
+.DS_Store
+# Firebase configuration
+google-services.json
+# Kotlin generated files
+.kotlin/
+
+# KSP generated files
+ksp-deps.txt
+
+# Release artifacts
+/app/release/
+
+# All generated build directories
+**/build/
+
+# Local configuration
+local.properties
+
+# Firebase configuration
+google-services.json
