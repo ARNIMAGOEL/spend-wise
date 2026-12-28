@@ -2,6 +2,13 @@
 
 SpendWise is an Android application designed to help users manage their personal finances by tracking expenses, setting budgets, and monitoring spending habits through an intuitive interface.
 
+## 📥 Download SpendWise
+
+**[⬇️ Download SpendWise v1.0.0](https://github.com/ARNIMAGOEL/spend-wise/releases/tag/v1.0.0)**
+
+Download the APK from GitHub Releases, install it on your Android device, and explore the application.
+
+
 ## Features
 
 - **User Authentication:** Register and log in using Firebase Authentication.
