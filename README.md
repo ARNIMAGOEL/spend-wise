@@ -68,19 +68,19 @@ com.example.spendwise
 ## 📸 Screenshots
 
 ### Login Screen
-![Login Screen](screenshots/login.jpeg)
+![Login Screen](https://raw.githubusercontent.com/ARNIMAGOEL/spend-wise/main/screenshots/login.jpeg)
 
 ### Home Screen
-![Home Screen](screenshots/home.jpeg)
+![Home Screen](https://raw.githubusercontent.com/ARNIMAGOEL/spend-wise/main/screenshots/home.jpeg)
 
 ### Transactions
-![Transactions](screenshots/transactions.jpeg)
+![Transactions](https://raw.githubusercontent.com/ARNIMAGOEL/spend-wise/main/screenshots/transactions.jpeg)
 
 ### Budget Management
-![Budget Management](screenshots/budgets.jpeg)
+![Budget Management](https://raw.githubusercontent.com/ARNIMAGOEL/spend-wise/main/screenshots/budgets.jpeg)
 
 ### Analytics
-![Analytics](screenshots/analytics.jpeg)
+![Analytics](https://raw.githubusercontent.com/ARNIMAGOEL/spend-wise/main/screenshots/analytics.jpeg)
 
 1. Clone the repository:
 
