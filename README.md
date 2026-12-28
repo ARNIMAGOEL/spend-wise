@@ -65,17 +65,22 @@ com.example.spendwise
     └── transactions
 ```
 
-## Screenshots
+## 📸 Screenshots
 
-![SpendWise Home Screen](screenshots/home.jpeg)
+### Login Screen
+![Login Screen](screenshots/login.jpeg)
 
-![SpendWise Transactions](screenshots/transactions.jpeg)
+### Home Screen
+![Home Screen](screenshots/home.jpeg)
 
-![SpendWise Budget](screenshots/budget.jpeg)
+### Transactions
+![Transactions](screenshots/transactions.jpeg)
 
-![SpendWise Analytics](screenshots/analytics.jpeg)
+### Budget Management
+![Budget Management](screenshots/budgets.jpeg)
 
-![SpendWise Login](screenshots/login.jpeg)
+### Analytics
+![Analytics](screenshots/analytics.jpeg)
 
 1. Clone the repository:
 
