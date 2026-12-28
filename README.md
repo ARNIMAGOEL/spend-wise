@@ -74,7 +74,7 @@ com.example.spendwise
 <img src="https://raw.githubusercontent.com/ARNIMAGOEL/spend-wise/main/screenshots/home.jpeg" width="300">
 
 ### Transactions
-<img src="https://raw.githubusercontent.com/ARNIMAGOEL/spend-wise/main/screenshots/transaction.jpeg" width="300">
+<img src="https://raw.githubusercontent.com/ARNIMAGOEL/spend-wise/main/screenshots/transactions.jpeg" width="300">
 
 ### Budget Management
 <img src="https://raw.githubusercontent.com/ARNIMAGOEL/spend-wise/main/screenshots/budgets.jpeg" width="300">
